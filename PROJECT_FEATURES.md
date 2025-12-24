@@ -1,3 +1,5 @@
 " Implemented Features" 
 "## T-3: Implemented User Verification System" 
 "## T-3: House Owners upload property ownership documents and Tenants submit identity verification through phone number or NID; the system forwards submissions to admins, updates verification status, and displays verification badges upon approval." 
+"## T-1: Implement User Registration System" 
+"## T-1:Users  provide full name, email address, username, password, phone number, gender, NID or passport details, addresses, optional profile image, and OTP & the system validates the OTP and creates a verified user account. " 
